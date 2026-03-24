@@ -1,48 +1,63 @@
-<!DOCTYPE html>
-<html lang="pt-br">
-<head>
-    <meta charset="UTF-8">
-    <title>Trabalho CSS</title>
+# Conceitos de CSS
 
-    <!-- CSS INTERNO -->
-    <style>
-        /* Seletor universal */
-        * {
-            font-family: Arial;
-        }
+## CSS Interno
+O CSS interno é aquele que fica dentro do próprio arquivo HTML, utilizando a tag <style> dentro do <head>. Ele serve para estilizar apenas aquela página.
 
-        /* Seletor de elemento */
-        p {
-            color: red;
-        }
+Exemplo:
+<style>
+  p {
+    color: blue;
+  }
+</style>
 
-        /* Seletor de classe */
-        .texto {
-            color: green;
-        }
+## CSS Externo
+O CSS externo é feito em um arquivo separado (ex: style.css) e ligado ao HTML usando a tag <link>. Ele permite reutilizar o estilo em várias páginas.
 
-        /* Seletor de ID */
-        #titulo {
-            color: blue;
-        }
+Exemplo:
+<link rel="stylesheet" href="style.css">
 
-        /* Seletor descendente */
-        div p {
-            color: purple;
-        }
-    </style>
-</head>
-<body>
+---
 
-    <h1 id="titulo">Título da Página</h1>
+## Seletores CSS
 
-    <p>Parágrafo normal (seletor de elemento)</p>
+Os seletores são usados para escolher quais elementos do HTML serão estilizados.
 
-    <p class="texto">Parágrafo com classe</p>
+### 1. Seletor de elemento
+Seleciona todos os elementos de um tipo.
 
-    <div>
-        <p>Parágrafo dentro da div (seletor descendente)</p>
-    </div>
+Exemplo:
+p {
+  color: red;
+}
 
-</body>
-</html>
+### 2. Seletor de classe
+Seleciona elementos com uma classe específica.
+
+Exemplo:
+.texto {
+  color: green;
+}
+
+### 3. Seletor de ID
+Seleciona um único elemento com um ID.
+
+Exemplo:
+#titulo {
+  color: blue;
+}
+
+### 4. Seletor universal
+Seleciona todos os elementos da página.
+
+Exemplo:
+* {
+  margin: 0;
+}
+
+### 5. Seletor descendente
+Seleciona elementos dentro de outros elementos.
+
+Exemplo:
+div p {
+  color: purple;
+}
